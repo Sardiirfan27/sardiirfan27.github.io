@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
+  <url>
+    <loc>https://sardiirfan27.github.io/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://sardiirfan27.github.io/src/assets/images/hero_ai_training_v2_1798723926000.jpg</image:loc>
+      <image:title>Corporate Training AI, Agentic AI &amp; Data Jakarta – Sardi Irfansyah</image:title>
+      <image:caption>Sesi corporate training strategi AI, Agentic AI, dan Data di ruang rapat modern Jakarta bersama tim profesional</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ik.imagekit.io/ainoid/training/sardi-irfansyah-founder-ceo-ai-noid.png?v=2</image:loc>
+      <image:title>Sardi Irfansyah – Trainer Profesional, SME &amp; Konsultan AI Data</image:title>
+      <image:caption>Potret profesional Sardi Irfansyah, trainer, mentor, Subject Matter Expert, dan konsultan AI, Data Science, Analytics, Engineering, serta Automation di Jakarta</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sardiirfan27.github.io/src/assets/images/prog_agentic_ai_v2_1798723926471.jpg</image:loc>
+      <image:title>Pelatihan AI Agents &amp; Agentic AI Workflows</image:title>
+      <image:caption>Diagram arsitektur multi-agent LangGraph, RAG, MCP, dan Human-in-the-Loop untuk corporate training AI Agent</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sardiirfan27.github.io/src/assets/images/prog_gen_ai_v2_1798723926549.jpg</image:loc>
+      <image:title>Corporate Training Applied AI &amp; Generative AI</image:title>
+      <image:caption>Sesi executive training Generative AI, prompt engineering, dan tata kelola AI untuk perusahaan di Jakarta</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sardiirfan27.github.io/src/assets/images/program_workflow_automation_1798719218711.jpg</image:loc>
+      <image:title>Pelatihan Workflow &amp; Process Automation (n8n)</image:title>
+      <image:caption>Perancangan otomasi alur kerja bisnis terintegrasi dengan node, REST API, webhook, dan n8n</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sardiirfan27.github.io/src/assets/images/prog_data_eng_v2_1798723927491.jpg</image:loc>
+      <image:title>Corporate Training Data Engineering &amp; Modern Pipelines</image:title>
+      <image:caption>Diskusi arsitektur pipeline ETL/ELT, dbt, Apache Airflow, dan cloud data warehouse untuk perusahaan</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sardiirfan27.github.io/src/assets/images/prog_data_sci_v2_1798723927647.jpg</image:loc>
+      <image:title>Corporate Training Data Science &amp; Applied Machine Learning</image:title>
+      <image:caption>Analisis notebook Python, model prediksi machine learning, heatmap korelasi, dan evaluasi akurasi</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sardiirfan27.github.io/src/assets/images/prog_data_analytics_v2_1798723927707.jpg</image:loc>
+      <image:title>Corporate Training Data Analytics &amp; Business Intelligence</image:title>
+      <image:caption>Presentasi dashboard KPI eksekutif berbasis SQL, Power Query, Star Schema, dan DAX</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sardiirfan27.github.io/src/assets/images/portfolio_telco_yt.jpg</image:loc>
+      <image:title>Telco Intelligence System – Full-Stack Data Science &amp; AI</image:title>
+      <image:caption>Dashboard analisis churn pelanggan telekomunikasi, AI agent, dan chatbot AI karya Sardi Irfansyah</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sardiirfan27.github.io/src/assets/images/portfolio_mars_yt.jpg</image:loc>
+      <image:title>MARS – Multimodal AI-Powered Furniture Recommender System</image:title>
+      <image:caption>Aplikasi rekomendasi furnitur berbasis multimodal embeddings, analisis gambar, dan chatbot AI karya Sardi Irfansyah</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sardiirfan27.github.io/src/assets/images/portfolio_travel_chatbot_yt.jpg</image:loc>
+      <image:title>AI-Powered Travel Agent Chatbot – Make Automation</image:title>
+      <image:caption>Chatbot AI layanan paket Umrah terintegrasi Make dan Google Sheets untuk mengurangi pekerjaan manual hingga 90% lebih cepat</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sardiirfan27.github.io/src/assets/images/portfolio_powerbi_sales_yt.jpg</image:loc>
+      <image:title>Power BI: Sales Dashboard – Business Intelligence</image:title>
+      <image:caption>Dashboard interaktif Power BI dan DAX untuk analisis penjualan, biaya pengiriman, dan pengambilan keputusan bisnis</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sardiirfan27.github.io/src/assets/images/portfolio_ainoid_edtech_yt.jpg</image:loc>
+      <image:title>AI-NOID – EdTech &amp; IT Solutions Platform</image:title>
+      <image:caption>Platform EdTech terintegrasi LMS, bootcamp, corporate training, dan AI chatbot asisten layanan</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sardiirfan27.github.io/src/assets/images/portfolio_gemini_election_yt.jpg</image:loc>
+      <image:title>Election Data Extraction &amp; Analysis – Google Gemini Multimodal LLM</image:title>
+      <image:caption>Aplikasi ekstraksi dan analisis hasil pemilu Indonesia dari gambar KPU menggunakan Google Gemini dan Streamlit</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sardiirfan27.github.io/src/assets/images/portfolio_looker_superstore_yt.jpg</image:loc>
+      <image:title>Superstore Dashboard – Looker Studio</image:title>
+      <image:caption>Dashboard interaktif Looker Studio untuk visualisasi tren penjualan dan profit dengan filter harian, mingguan, dan bulanan</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sardiirfan27.github.io/src/assets/images/portfolio_disaster_nlp_1798870935122.jpg</image:loc>
+      <image:title>Disaster Tweets Prediction &amp; Location Identification – NLP</image:title>
+      <image:caption>Deteksi tweet bencana dan identifikasi lokasi terdampak menggunakan TensorFlow, TFLite, LSTM, GRU, dan Named Entity Recognition</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sardiirfan27.github.io/src/assets/images/portfolio_pneumonia_cnn_1798870935566.jpg</image:loc>
+      <image:title>Pneumonia Detection with CNN – Accuracy 97% &amp; Recall 98%</image:title>
+      <image:caption>Model Computer Vision klasifikasi citra rontgen dada menggunakan CNN, transfer learning, TensorFlow, dan TFLite</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sardiirfan27.github.io/src/assets/images/portfolio_movie_recsys_1798870935974.jpg</image:loc>
+      <image:title>Movie Recommendation System – SVD &amp; Collaborative Filtering</image:title>
+      <image:caption>Sistem rekomendasi film berbasis Content-Based, Demographic, dan Collaborative Filtering dengan TMDB API</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sardiirfan27.github.io/src/assets/images/prog_dl_nlp_cv_1798871368156.jpg</image:loc>
+      <image:title>Bootcamp Deep Learning, NLP &amp; Computer Vision</image:title>
+      <image:caption>Pelatihan intensif neural network, Natural Language Processing, Transformers, CNN, dan deteksi objek Computer Vision</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sardiirfan27.github.io/src/assets/images/prog_time_series_1798871366794.jpg</image:loc>
+      <image:title>Bootcamp Time Series Forecasting – AR, MA, SARIMA, SARIMAX, Tree, Prophet &amp; LSTM</image:title>
+      <image:caption>Pelatihan peramalan deret waktu mencakup AR, MA, SARIMA, SARIMAX, XGBoost/LightGBM, Prophet, dan deep learning LSTM</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sardiirfan27.github.io/src/assets/images/prog_looker_studio_1798871988084.jpg</image:loc>
+      <image:title>Membangun Dashboard Menggunakan Looker Data Studio</image:title>
+      <image:caption>Pelatihan spesialis dashboard interaktif cloud menggunakan Looker Studio, Google Sheets, BigQuery, dan calculated fields</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sardiirfan27.github.io/src/assets/images/prog_tableau_dashboard_1798871987498.jpg</image:loc>
+      <image:title>Membangun Dashboard Menggunakan Tableau (Tableau Dashboard)</image:title>
+      <image:caption>Pelatihan membangun Tableau Dashboard interaktif dengan Calculated Fields, LOD Expressions, dan data storytelling eksekutif</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sardiirfan27.github.io/src/assets/images/prog_apache_superset_clean_1798872261970.jpg</image:loc>
+      <image:title>Membangun Dashboard Menggunakan Apache Superset</image:title>
+      <image:caption>Pelatihan BI open-source dengan Apache Superset mencakup SQL Lab, One Big Table, dashboard interaktif, forecasting Prophet, dan RBAC</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sardiirfan27.github.io/src/assets/images/prog_apache_doris_1798872230106.jpg</image:loc>
+      <image:title>Advanced Data Analytics dengan Apache Doris</image:title>
+      <image:caption>Pelatihan database analitik terdistribusi Apache Doris mencakup table modeling, partitioning, advanced SQL, AI Functions, full-text search, Python UDF, dan Data Catalog</image:caption>
+    </image:image>
+  </url>
+</urlset>
